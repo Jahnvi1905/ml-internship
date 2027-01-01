@@ -1,0 +1,9 @@
+streamlit
+openai
+pandas
+python-dotenv
+plotly
+reportlab
+openpyxl
+kaleido
+matplotlib

@@ -1,0 +1,11 @@
+import numpy as np
+# a=np.full(7,10)
+# print(a)
+# a=np.full([3,5],420)
+# print(a)
+# a=np.arange(0,21,2)
+# print(a)
+a=np.arange(0,100,2)
+print(a)
+b=a.reshape([10,5])
+print(b)
